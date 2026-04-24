@@ -1,0 +1,447 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+      font-family: "Raleway", sans-serif;
+
+}
+header{
+   background: url(Rectangle\ 75.png) no-repeat center/cover;
+height: 1080px;
+display: flex;
+align-items: start;
+    justify-content: space-evenly;
+
+}
+a{
+    color: rgb(0, 0, 0);
+padding: 15px;
+}
+a:hover{
+    border-bottom: 2px solid blue;
+}
+.navz{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+ul{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+margin-top: 20px;
+margin-bottom: 250px;
+
+}
+
+.logo{
+    display: flex;
+justify-content: center;
+margin-top: 0px;  
+margin-right: 350px; 
+    flex-direction: column;
+align-items: center;
+}
+.h{
+    color: #01353E;
+    text-align: center;
+    margin: 200px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    
+}
+.ota1{
+    display: flex;
+    justify-content: center;
+align-items: center;
+gap: 250px;
+
+}
+.bola1{
+       display: flex;
+    justify-content: space-between;
+align-items: start;
+flex-direction: column;
+height: 500px;
+}
+.maxalla{
+    height: 1000px;
+    background-color: rgb(231, 231, 231);
+    margin-top: 250px;
+    padding-top: 10px;
+}
+.ch{
+    margin-left: 15px;
+}
+.k3o{
+    width: 450px;
+           display: flex;
+    justify-content: center;
+align-items: center;
+flex-direction: column;
+}
+.s2{
+            display: flex;
+    justify-content: center;
+align-items: center;
+gap: 10px;
+}
+.orta2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     margin: 0 auto;
+    max-width: 100%;
+    width: 70%;
+}
+h2{
+    display: flex;
+    align-items: center;
+}
+.orta3{
+    margin: 100px auto;
+    max-width: 100%;
+    width: 70%;
+      display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.w1{
+      display: flex;
+    align-items: center;
+    margin-top: 40px;
+}
+.x2{
+       display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 40px;
+}
+.aloxida{
+      margin: 0 auto;
+    max-width: 100%;
+    width: 70%;
+       display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.uyo{
+    width: 500px;
+}
+.yh{
+    
+    margin: 100px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+}
+.xal{
+    background: url(Rectangle\ 88.png) no-repeat right;
+    height: 900px;
+}
+.qator{
+    display: flex;
+    align-items: center;
+   
+    
+}
+.ok{
+    font-size: 30px;
+    padding: 30px;
+        margin-bottom: 20px;
+transition: 0.5s;
+}
+.ok:hover{
+    color: #00B2A0;
+}
+
+.muzey{
+      margin: 0 auto;
+    max-width: 100%;
+    width: 70%;
+
+}
+.gal{
+    display: flex;
+    justify-content: space-between;
+    width: 600px;
+    align-items: center;
+    
+}
+.bib{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 100px;
+}
+.k1{
+    padding: 30px;
+    border-radius: 15px;
+    background-color: white;
+    font-size: 30px;
+    transition: 0.5s;
+    
+
+}
+.k1:hover{
+    background-color: aqua;
+    padding: 35px;
+}
+.k1:active{
+    background-color: rgb(64, 64, 255);
+padding: 30px;
+}
+.kno{
+    display: flex;
+    justify-content: center;
+    margin: 50px 0px;
+}
+.c100{
+    margin:  0 auto;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    max-width: 100%;
+    width: 70%;
+}
+.kocha{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+.uy{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+.kocha2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+    margin-top: 10px;
+}
+.h0{
+    color: #01353E;
+    text-align: center;
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+}
+.orq{
+    background: url(Rectangle\ 75.png) no-repeat center/cover;
+height: 9   00px;
+
+
+}
+.orq1{
+    max-width: 100%;
+    width: 70%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 900px;
+    
+}
+.ong{
+    margin-left: 800px;
+}
+.tsu{
+    width: 1900px;
+}
+.hvr-float{
+    height: 450px;
+    line-height: 50px;
+    width: 390px;
+    border: 3px solid black;
+    border-radius: 30px;
+    text-align: center;
+}
+.hvr-float:hover{
+    background-color: rgb(175, 255, 255);
+}
+
+
+.otabek{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    align-items: center;
+    max-width: 100%;
+    width: 70%;
+    margin: 0 auto;
+}
+iframe{
+    width: 800px;
+    margin: auto;
+    height: 600px;
+}
+.tr{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 100px 0px;
+}
+
+footer{
+    background-color: #00B2A0;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.post{
+    width: 100%;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.m1{
+display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    width: 300px;
+    height: 330px;
+}
+.m2{
+    background-color: rgb(223, 223, 223);
+     width: 300px;
+    height: 350px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+}
+input, textarea{
+    width: 300px;
+    border: none;
+    padding: 10px;
+border-bottom: 2px solid aqua;
+}
+.k2{
+    padding: 10px;
+    border-radius: 7px;
+    background-color: white;
+    font-size: 15px;
+    transition: 0.3s;
+    
+
+}
+.k2:hover{
+    background-color: aqua;
+    padding: 14px;
+}
+.k2:active{
+    background-color: rgb(64, 64, 255);
+padding: 10px;
+}
+textarea{
+    height: 90px;
+}
+.soz1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    font-size: 25px;
+}
+.soz{
+    padding: 15px;
+
+}
+.soz:hover{
+    color: #00B2A0;
+}
+.soz:active{
+    background-color: rgb(93, 93, 255);
+    padding: 10px;
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
